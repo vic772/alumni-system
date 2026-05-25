@@ -1,19 +1,27 @@
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
-import Home from './pages/home'
-import About from './pages/about'
-import Contact from './pages/contact'
-import Dashboard from './pages/dashboard'
-import Donation from './pages/donation'
-import Event from './pages/event'
-import Login from './pages/login'
-import Profile from './pages/profile'
-import Registration from './pages/registration'
-import Setting from './pages/setting'
+import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import Home from "./pages/home";
+import About from "./pages/about";
+import Contact from "./pages/contact";
+import Dashboard from "./pages/dashboard";
+import Donation from "./pages/donation";
+import Event from "./pages/event";
+import Login from "./pages/login";
+import Profile from "./pages/profile";
+import Registration from "./pages/registration";
+import Setting from "./pages/setting";
 
 function App() {
   return (
     <BrowserRouter>
-      <nav style={{ padding: '15px', borderBottom: '1px solid #ccc', display: 'flex', flexWrap: 'wrap', gap: '15px' }}>
+      <nav
+        style={{
+          padding: "15px",
+          borderBottom: "1px solid #ccc",
+          display: "flex",
+          flexWrap: "wrap",
+          gap: "15px",
+        }}
+      >
         <Link to="/">Home</Link>
         <Link to="/about">About</Link>
         <Link to="/contact">Contact</Link>
@@ -39,7 +47,7 @@ function App() {
         <Route path="/setting" element={<Setting />} />
       </Routes>
     </BrowserRouter>
-  )
+  );
 }
 
-export default App
+export default App;
